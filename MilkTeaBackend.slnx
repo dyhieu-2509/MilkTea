@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="DTOs/DTOs.csproj" />
+  <Project Path="MilkTeaBackend/MilkTeaBackend.csproj" />
+  <Project Path="Models/Models.csproj" />
+  <Project Path="MyServices/MyServices.csproj" />
+</Solution>
